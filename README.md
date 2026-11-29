@@ -20,10 +20,7 @@ Prerequisites
 Node.js v18+
 MongoDB URI (Atlas or local)
 
-Installation
-bash# Clone the repo
-git clone https://github.com/palakbodkhe/InternMatch.git
-cd InternMatch
+
 
 # Install backend dependencies
 cd server
