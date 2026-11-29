@@ -56,9 +56,3 @@ InternMatch/
     ├── routes/
     ├── middleware/
     └── server.js
-
-
-
-Author
-Palak Bodkhe
-B.Tech CSE 
