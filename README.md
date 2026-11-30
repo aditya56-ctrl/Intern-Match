@@ -4,6 +4,8 @@ InternMatch is a full-stack web application built using the MERN stack that help
 
 The platform connects students with recruiters by providing separate functionalities for both user roles. Students can browse, filter, and apply for internships, while recruiters can create and manage internship listings and view applications.
 
+Live Demo: internmatch-silk.vercel.app
+
 ## ✨ Features
 
 ### 👨‍🎓 Student Features
